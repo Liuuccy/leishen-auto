@@ -1,0 +1,6 @@
+1、下载压缩包后找到自己雷神加速器的安装路径，解压至安装路径中如：D:\Program Files\LeiGod_Acc
+2、然后找到install_env.bat文件鼠标右键点击管理员运行，等待安装环境，环境配置好后回车会自动退出窗口
+3、找到start_hidden.vbs右键创建快捷方式，然后找到快捷方式，右键剪切
+4、按下键盘win+R，然后输入shell:startup，将快捷方式粘贴至这个位置
+
+ps：一定要注意所有压缩包的文件要和leigod.exe是同一个文件夹下，或者在LeiGod_Acc文件夹下
